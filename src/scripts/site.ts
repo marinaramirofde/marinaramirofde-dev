@@ -46,7 +46,19 @@ function applyLocale(locale: Locale) {
     const key = element.dataset.i18n;
     if (!key) return;
     const value = getNestedValue(dictionary, key);
-    if (typeof value === "string") element.textContent = value;
+    if (typeof value === "string") {
+      const parts = value.split(/\s*[|│]\s*/);
+      element.replaceChildren();
+      parts.forEach((part, index) => {
+        if (index > 0) {
+          const separator = document.createElement("span");
+          separator.className = "clean-separator";
+          separator.setAttribute("aria-hidden", "true");
+          element.append(separator);
+        }
+        element.append(document.createTextNode(part));
+      });
+    }
   });
 
   document.querySelectorAll<HTMLMetaElement>("[data-i18n-content]").forEach((element) => {

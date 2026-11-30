@@ -69,6 +69,7 @@
 .clean-summary__body > p,.clean-summary__body article > p { color: var(--home-muted); margin-top: 16px; }
 .clean-home .clean-meta { color: var(--home-accent); font-weight: 600; font-size: .85rem; margin: 0 0 12px; }
 .clean-experience-links { display: flex; flex-wrap: wrap; gap: 8px 32px; }
+.clean-separator { display: inline-block; width: 2px; height: 1.25em; margin-inline: .55em; vertical-align: -.22em; background: currentColor; opacity: .7; }
 .clean-education { background: #f2f5f6; }
 .clean-thesis { margin-top: 30px; padding-top: 28px; border-top: 1px solid var(--home-line); }
 .clean-distinction { display: inline-block; background: #dfe0c3; color: #344c4b; border-radius: 5px; font-size: .75rem; font-weight: 700; padding: 4px 10px; margin-bottom: 14px; }

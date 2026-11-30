@@ -1,0 +1,6 @@
+---
+interface Props { value: string; path: string; }
+const { value, path } = Astro.props;
+const parts = value.split(/\s*[|│]\s*/);
+---
+<span data-i18n={path}>{parts.map((part, index) => <>{index > 0 && <span class="clean-separator" aria-hidden="true"></span>}{part}</>)}</span>
