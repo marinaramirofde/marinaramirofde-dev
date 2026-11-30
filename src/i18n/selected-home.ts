@@ -1,13 +1,13 @@
 export const selectedHomeEs = {
   welcome: "Hola, soy Marina.", headline: "Marina Ramiro",
-  intro: "Ingeniera Informática del Software especializada en realidad extendida (XR), desarrollo de software e innovación tecnológica.",
-  projectsCta: "Ver proyectos", connectCta: "Conectar", photo: "Un espacio para mi próxima foto", photoNote: "Desarrolladora de Software · Innovación y liderazgo técnico",
+  intro: "Ingeniera Informática del Software especializada en XR, innovación tecnológica y desarrollo de soluciones digitales para salud e investigación.",
+  projectsCta: "Ver proyectos", connectCta: "Conectar", photo: "Un espacio para mi próxima foto", photoNote: "Desarrollo XR · Innovación · Visión de producto",
   stackTitle: "Tecnologías y herramientas", stackIntro: "Mi base para diseñar, desarrollar y dar forma a nuevas soluciones.",
-  aboutTitle: "Sobre mí", aboutLead: "Ideas con propósito. Tecnología con impacto.",
+  aboutTitle: "Sobre mí", aboutLead: "Tecnología útil, creada con quienes la necesitan.",
   about: [
-    ["Soy ", "Ingeniera Informática del Software", ", especializada en tecnologías inmersivas (XR), desarrollo de software e ", "innovación tecnológica", "."],
-    ["Me apasiona impulsar proyectos innovadores, ", "transformando ideas y necesidades en soluciones de valor", ". Mi experiencia abarca el ciclo completo de los proyectos, desde la conceptualización y el diseño hasta el desarrollo, la validación y la evolución del producto."],
-    ["Combino ", "visión tecnológica, pensamiento estratégico y orientación a las personas", " para conectar equipos, identificar oportunidades y convertir nuevos retos en soluciones con impacto real."]
+    ["Soy ", "Ingeniera Informática del Software y desarrolladora XR", ", con experiencia en innovación tecnológica y soluciones digitales para salud e investigación."],
+    ["En ARTEMISA he liderado el ", "desarrollo y la coordinación técnica de una solución de realidad aumentada para neurocirugía", ", desde la integración de imagen médica hasta la validación con profesionales sanitarios."],
+    ["Conecto ", "ingeniería de software, visión de producto y comunicación con usuarios y equipos multidisciplinares", " para transformar necesidades reales en experiencias tecnológicas útiles."]
   ],
   belief: "Creo en una innovación que va más allá de la tecnología: la que conecta ideas, personas y oportunidades para transformar el futuro.",
   contactTitle: "Hablemos", emailLabel: "Correo electrónico", phoneLabel: "Teléfono",
@@ -25,14 +25,14 @@ export const selectedHomeEs = {
 };
 export const selectedHomeEn: typeof selectedHomeEs = {
   welcome: "Hi, I’m Marina.", headline: "Marina Ramiro",
-  intro: "Software Engineer specialising in extended reality (XR), software development and technological innovation.",
-  projectsCta: "View projects", connectCta: "Connect", photo: "A space for my upcoming photo", photoNote: "Software Developer · Innovation and Technical Leadership",
+  intro: "Software Engineer specialising in XR, technological innovation, and digital solutions for healthcare and research.",
+  projectsCta: "View projects", connectCta: "Connect", photo: "A space for my upcoming photo", photoNote: "XR Development · Innovation · Product Thinking",
   stackTitle: "Technologies and tools", stackIntro: "The foundation I use to design, develop and shape new solutions.",
-  aboutTitle: "About me", aboutLead: "Ideas with purpose. Technology with impact.",
+  aboutTitle: "About me", aboutLead: "Useful technology, built with the people who need it.",
   about: [
-    ["I’m a ", "Software Engineer", " specialising in immersive technologies (XR), software development and ", "technological innovation", "."],
-    ["I’m passionate about driving innovative projects, ", "turning ideas and needs into valuable solutions", ". My experience spans the full project lifecycle, from concept and design through development, validation and product evolution."],
-    ["I combine ", "technological vision, strategic thinking and a people-centred approach", " to connect teams, identify opportunities and turn new challenges into solutions with real impact."]
+    ["I'm a ", "Software Engineer and XR Developer", " with experience in technological innovation and digital solutions for healthcare and research."],
+    ["At ARTEMISA, I have led the ", "technical development and coordination of an augmented reality solution for neurosurgery", ", from medical imaging integration to validation with healthcare professionals."],
+    ["I connect ", "software engineering, product thinking, and communication with users and multidisciplinary teams", " to turn real needs into useful technology experiences."]
   ],
   belief: "I believe in innovation that goes beyond technology: connecting ideas, people and opportunities to transform the future.",
   contactTitle: "Let’s talk", emailLabel: "Email", phoneLabel: "Phone",
