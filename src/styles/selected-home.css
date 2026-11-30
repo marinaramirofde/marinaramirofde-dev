@@ -47,14 +47,13 @@
   --home-accent: #285e70;
   background: #e7f1f4;
 }
-.clean-about .clean-belief { border-left-color: #7aa9b5; }
 .clean-about .clean-contact { border-top-color: #c1d8df; }
 .clean-about__grid { display: grid; grid-template-columns: .8fr 1.3fr; gap: 36px 85px; }
 .clean-about header h2 { max-width: 13ch; }
 .clean-prose p + p { margin-top: 20px; }
 .clean-prose p { color: var(--home-muted); }
 .clean-prose strong { color: var(--home-ink); font-weight: 700; }
-.clean-home .clean-belief { border-left: 3px solid #8ea39d; padding-left: 22px; margin-top: 28px; }
+.clean-home .clean-belief { margin-top: 28px; }
 .clean-contact { grid-column: 1 / -1; border-top: 1px solid #d8d6d3; padding-top: 28px; font-style: normal; display: flex; flex-wrap: wrap; align-items: center; gap: 22px 48px; scroll-margin-top: 120px; }
 .clean-contact h3 { margin-right: auto; }
 .clean-contact a { overflow-wrap: anywhere; font-weight: 600; min-height: 48px; }

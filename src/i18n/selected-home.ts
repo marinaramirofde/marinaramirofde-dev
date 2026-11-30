@@ -6,8 +6,8 @@ export const selectedHomeEs = {
   aboutTitle: "Sobre mí", aboutLead: "Tecnología útil, creada con quienes la necesitan.",
   about: [
     ["Soy ", "Ingeniera Informática del Software y desarrolladora XR", ", con experiencia en innovación tecnológica y soluciones digitales para salud e investigación."],
-    ["En ARTEMISA he liderado el ", "desarrollo y la coordinación técnica de una solución de realidad aumentada para neurocirugía", ", desde la integración de imagen médica hasta la validación con profesionales sanitarios."],
-    ["Conecto ", "ingeniería de software, visión de producto y comunicación con usuarios y equipos multidisciplinares", " para transformar necesidades reales en experiencias tecnológicas útiles."]
+    ["Combino ", "capacidad técnica, iniciativa y visión de producto", " para identificar necesidades, explorar oportunidades y convertir ideas en soluciones útiles. Trabajo con autonomía y participo en la definición, el desarrollo y la mejora de nuevas propuestas tecnológicas."],
+    ["Me apoyo en la ", "comunicación, la coordinación de equipos multidisciplinares y la creación de conexiones profesionales", " para acercar perfiles técnicos y no técnicos, compartir conocimiento e impulsar colaboraciones."]
   ],
   belief: "Creo en una innovación que va más allá de la tecnología: la que conecta ideas, personas y oportunidades para transformar el futuro.",
   contactTitle: "Hablemos", emailLabel: "Correo electrónico", phoneLabel: "Teléfono",
@@ -31,8 +31,8 @@ export const selectedHomeEn: typeof selectedHomeEs = {
   aboutTitle: "About me", aboutLead: "Useful technology, built with the people who need it.",
   about: [
     ["I'm a ", "Software Engineer and XR Developer", " with experience in technological innovation and digital solutions for healthcare and research."],
-    ["At ARTEMISA, I have led the ", "technical development and coordination of an augmented reality solution for neurosurgery", ", from medical imaging integration to validation with healthcare professionals."],
-    ["I connect ", "software engineering, product thinking, and communication with users and multidisciplinary teams", " to turn real needs into useful technology experiences."]
+    ["I combine ", "technical skills, initiative and product thinking", " to identify needs, explore opportunities and turn ideas into useful solutions. I work independently and contribute to defining, developing and improving new technology proposals."],
+    ["I draw on ", "communication, multidisciplinary team coordination and professional networking", " to bring technical and non-technical people together, share knowledge and build collaborations."]
   ],
   belief: "I believe in innovation that goes beyond technology: connecting ideas, people and opportunities to transform the future.",
   contactTitle: "Let’s talk", emailLabel: "Email", phoneLabel: "Phone",
