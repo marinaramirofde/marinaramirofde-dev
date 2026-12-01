@@ -3,6 +3,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import { portfolioConfig } from "../../config/portfolio.config";
 import { eventProfiles } from "../../data/events";
 import { getDictionary } from "../../i18n";
+import EventImagePlaceholder from "../../components/layout/EventImagePlaceholder.astro";
 
 export function getStaticPaths() {
   return eventProfiles.map((event, index) => ({
@@ -41,7 +42,7 @@ const basePath = import.meta.env.BASE_URL.endsWith("/") ? import.meta.env.BASE_U
     </header>
 
     <figure class="event-article__cover" data-reveal>
-      <img src={`${basePath}${event.image}`} alt={event.alt} loading="eager" />
+      <EventImagePlaceholder label={t.events.imagePlaceholder} cover />
       <figcaption><span data-i18n="events.article.story">{t.events.article.story}</span><b>{String(eventIndex + 1).padStart(2, "0")}</b></figcaption>
     </figure>
 

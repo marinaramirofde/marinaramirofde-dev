@@ -86,6 +86,7 @@ export const es = {
   events: {
     eyebrow: "Agenda / Comunidad", title: "Noticias y eventos",
     readMore: "Leer más",
+    imagePlaceholder: "Falta incluir",
     text: "Crónicas de los lugares donde la tecnología sale de la pantalla: encuentros, demostraciones, conversaciones y experiencias XR compartidas en comunidad.",
     newsroom: "Actualidad · XR, salud y tecnología",
     featured: "Evento destacado",

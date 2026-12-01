@@ -86,6 +86,7 @@ export const en = {
   events: {
     eyebrow: "Agenda / Community", title: "News and events",
     readMore: "Read more",
+    imagePlaceholder: "Image pending",
     text: "Stories from the places where technology leaves the screen: gatherings, demos, conversations and XR experiences shared with the community.",
     newsroom: "Newsroom · XR, health and technology",
     featured: "Featured event",
