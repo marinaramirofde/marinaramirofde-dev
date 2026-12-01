@@ -6,7 +6,7 @@ import { portfolioConfig } from "../config/portfolio.config";
 const t = getDictionary(portfolioConfig.defaultLocale);
 const e = t.experience;
 const cv = t.cv;
-const base = import.meta.env.BASE_URL;
+const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
 const photos = ["hololens-menu-original-v8.webp", "hololens-spine-v2.webp", "clinical-session.webp"];
 ---
 <BaseLayout title={`${t.nav.trajectory} · ${portfolioConfig.brandName}`} description={cv.intro}>
@@ -26,7 +26,7 @@ const photos = ["hololens-menu-original-v8.webp", "hololens-spine-v2.webp", "cli
         <p class="cv-date" data-i18n="cv.workDate">{cv.workDate}</p>
         <div>
           <h3 data-i18n="experience.workTitle">{e.workTitle}</h3>
-          <p class="cv-org"><span data-i18n="experience.workCompany">{e.workCompany}</span> · <span data-i18n="cv.project">{cv.project}</span></p>
+          <p class="cv-org">UMIB-IA · <a href="https://fisabio.san.gva.es/" target="_blank" rel="noopener noreferrer">FISABIO</a> · <a href="https://artemisapro.com/" target="_blank" rel="noopener noreferrer" data-i18n="cv.project">{cv.project}</a></p>
           <p data-i18n="experience.workIntro">{e.workIntro}</p>
           <ul>{e.workItems.map((item, i) => <li data-i18n={`experience.workItems.${i}`}>{item}</li>)}</ul>
           <a class="cv-link" href="https://artemisapro.com/" target="_blank" rel="noopener noreferrer"><span data-i18n="cv.projectLink">{cv.projectLink}</span> ↗</a>
@@ -44,8 +44,10 @@ const photos = ["hololens-menu-original-v8.webp", "hololens-spine-v2.webp", "cli
         <div>
           <h3 data-i18n="experience.educationTitle">{e.educationTitle}</h3>
           <p class="cv-org" data-i18n="experience.educationInstitution">{e.educationInstitution}</p>
-          <ul>{e.educationItems.map((item, i) => <li data-i18n={`experience.educationItems.${i}`}>{item}</li>)}</ul>
-          <a class="cv-link" href={`${base}proyectos/vr-ehabilitar`}><span data-i18n="experience.thesis">{e.thesis}</span> ↗</a>
+          <ul>
+            <li class="cv-thesis"><span data-i18n="cv.thesisLabel">{cv.thesisLabel}</span>: <a class="cv-thesis-link" href={`${base}proyectos/vr-ehabilitar`}><strong data-i18n="experience.thesis">{e.thesis}</strong> ↗</a> — <mark class="cv-honours" data-i18n="cv.honours">{cv.honours}</mark></li>
+            {e.educationItems.slice(1).map((item, i) => <li data-i18n={`experience.educationItems.${i + 1}`}>{item}</li>)}
+          </ul>
         </div>
       </div>
     </section>
@@ -86,6 +88,10 @@ const photos = ["hololens-menu-original-v8.webp", "hololens-spine-v2.webp", "cli
   .cv-entry p, li, td, th { font-size: .94rem; line-height: 1.75; }
   .cv-entry .cv-date, .cv-label { font-size: .84rem; color: #63717b; font-weight: 600; padding-top: 3px; }
   .cv-org { color: #285e70; font-weight: 650; }
+  .cv-org a, .cv-thesis-link { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+  .cv-org a:hover, .cv-thesis-link:hover { color: #174657; }
+  .cv-thesis-link { color: #285e70; }
+  .cv-honours { display: inline-block; padding: 1px 9px; border: 1px solid #efda8b; border-radius: 999px; background: #fff2b8; color: #65501b; font-weight: 650; }
   ul { margin: 12px 0 16px; padding-left: 19px; }
   li { padding-left: 3px; margin-bottom: 5px; }
   li::marker { color: #80929a; }
