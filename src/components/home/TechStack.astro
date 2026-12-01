@@ -3,7 +3,13 @@ import { technologies } from "../../data/technologies";
 import type { selectedHomeEs } from "../../i18n/selected-home";
 interface Props { t: typeof selectedHomeEs; base: string; }
 const { t, base } = Astro.props;
-const names = ["Unity", "C#", "OpenXR", "MRTK", "Meta Quest", "HoloLens", "3D Slicer", "JavaScript", "Git", "Jira"];
+const names = [
+  "Unity", "C#", "OpenXR", "MRTK", "Meta Quest", "HoloLens",
+  "3D Slicer", "DICOM", "NIfTI", "openEHR",
+  "Java", "JavaScript", "HTML", "CSS", "JSON",
+  "Git", "GitHub", "Git LFS", "Plastic SCM", "Visual Studio", "Visual Studio Code",
+  "Jira", "Trello", "Notion"
+];
 const stack = names.map(name => technologies.find(item => item.name === name)!);
 ---
 <section class="clean-stack clean-shell" id="technologies" aria-labelledby="stack-title">
