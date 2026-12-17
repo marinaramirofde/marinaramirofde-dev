@@ -1,11 +1,10 @@
 import { defineConfig } from "astro/config";
-
-const site = process.env.SITE_URL || "https://marinaramirofde.dev";
-const base = process.env.BASE_PATH || "/";
+import { siteConfig } from "./site.config.mjs";
 
 export default defineConfig({
-  site,
-  base,
+  site: siteConfig.origin,
+  base: siteConfig.base,
+  trailingSlash: "ignore",
   output: "static",
   build: {
     format: "directory"

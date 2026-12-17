@@ -11,7 +11,7 @@ export const cvEs = {
     ["Imagen médica", "NIfTI, DICOM, 3D Slicer, visualización volumétrica, segmentaciones anatómicas"],
     ["Integración clínica", "openEHR, EHRbase, integración y presentación de información clínica"],
     ["Producto e innovación", "Análisis de requisitos, evaluación tecnológica, diseño de interacción, pruebas de usabilidad"],
-    ["Colaboración y comunicación", "Coordinación técnica, trabajo con profesionales sanitarios y equipos multidisciplinares, documentación y transferencia tecnológica"],
+    ["Colaboración y comunicación", "Coordinación técnica, trabajo con profesionales sanitarios y equipos multidisciplinares, documentación y comunicación de resultados"],
     ["Idiomas", "Español nativo, inglés B2"]
   ]
 };
@@ -28,7 +28,7 @@ export const cvEn: typeof cvEs = {
     ["Medical imaging", "NIfTI, DICOM, 3D Slicer, volume rendering, anatomical segmentations"],
     ["Clinical integration", "openEHR, EHRbase, integration and presentation of clinical information"],
     ["Product and innovation", "Requirements analysis, technology evaluation, interaction design, usability testing"],
-    ["Collaboration and communication", "Technical coordination, collaboration with healthcare professionals and multidisciplinary teams, documentation and technology transfer"],
+    ["Collaboration and communication", "Technical coordination, collaboration with healthcare professionals and multidisciplinary teams, documentation and communication of findings"],
     ["Languages", "Native Spanish, English B2"]
   ]
 };

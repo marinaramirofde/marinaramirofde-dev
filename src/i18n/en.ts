@@ -35,7 +35,13 @@ export const en = {
   },
   about: {
     eyebrow: "About / Profile", title: "About",
-    text: "Software engineer and XR developer focused on useful, clear and technically robust immersive experiences for health, education, research and medical visualization.",
+    text: "Marina Ramiro Fernández, a software engineer and XR developer based in Valencia, Spain. Experience in applied research, technological innovation and HealthTech solutions for medical visualisation and rehabilitation.",
+    background: "Software Engineering graduate from the University of Seville (2018–2024). Experience as a Research Engineer and XR Developer at FISABIO, in the Joint Research Unit in Biomedical Imaging and Artificial Intelligence (UMIB-IA), from May 2025 to December 2026.",
+    expertise: "Technical experience covers software engineering, extended reality (XR), augmented reality (AR), virtual reality (VR), mixed reality (MR), biomedical imaging, three-dimensional medical visualisation and technology development for healthcare.",
+    growth: "I aim to grow in project management, open innovation, product development and technology transfer, and explore how emerging technologies can support digital transformation.",
+    projectsLink: "Explore ARTEMISA and VREHABILITAR",
+    trajectoryLink: "View education and professional experience",
+    growthTitle: "Interests and professional development",
     cta: "Read more", facts: ["Software engineering", "Extended reality", "Medical visualization"]
   },
   experience: {

@@ -4,6 +4,7 @@ import PageHeading from "../components/layout/PageHeading.astro";
 import { getDictionary } from "../i18n";
 import { portfolioConfig } from "../config/portfolio.config";
 const t = getDictionary(portfolioConfig.defaultLocale);
+const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
 ---
 
 <BaseLayout title={`Sobre mí · ${portfolioConfig.brandName}`}>
@@ -15,5 +16,20 @@ const t = getDictionary(portfolioConfig.defaultLocale);
     <div class="content-page__columns" data-reveal>
       {t.pages.roles.map((role: string, index: number) => <p data-i18n={`pages.roles.${index}`}>{role}</p>)}
     </div>
+    <section class="profile-context" aria-labelledby="profile-background-title">
+      <h2 id="profile-background-title" data-i18n="cv.experience">{t.cv.experience}</h2>
+      <p data-i18n="about.background">{t.about.background}</p>
+      <p data-i18n="about.expertise">{t.about.expertise}</p>
+      <p><a href={`${base}formacion-experiencia/`} data-i18n="about.trajectoryLink">{t.about.trajectoryLink}</a></p>
+      <p><a href={`${base}proyectos/`} data-i18n="about.projectsLink">{t.about.projectsLink}</a></p>
+      <h2 data-i18n="about.growthTitle">{t.about.growthTitle}</h2>
+      <p data-i18n="about.growth">{t.about.growth}</p>
+    </section>
   </article>
 </BaseLayout>
+<style>
+  .profile-context { margin-top: 2rem; }
+  .profile-context h2 { font-family: inherit; font-size: 1.3rem; line-height: 1.4; margin: 2rem 0 1rem; }
+  .profile-context p { font-size: 1rem; line-height: 1.8; }
+  .profile-context a { text-underline-offset: 4px; }
+</style>

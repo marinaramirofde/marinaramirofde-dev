@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://marinaramirofde.github.io/marinaramirofde-dev/sitemap-index.xml

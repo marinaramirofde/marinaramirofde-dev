@@ -1,0 +1,30 @@
+---
+import { getPageMetadata, routeFromPath, pageUrl, assetUrl } from "../../seo/metadata";
+import { buildStructuredData, serializeStructuredData } from "../../seo/structured-data";
+import { portfolioConfig } from "../../config/portfolio.config";
+interface Props { title?: string; description?: string; }
+const route = routeFromPath(Astro.url.pathname);
+const metadata = getPageMetadata(route, Astro.props);
+const canonical = pageUrl(route);
+const image = assetUrl(metadata.image || "social/professional-profile.png");
+const imageAlt = metadata.imageAlt || `${portfolioConfig.brandName} · Ingeniería de software, XR e innovación tecnológica`;
+---
+<title>{metadata.title}</title>
+<meta name="description" content={metadata.description} />
+<meta name="author" content={portfolioConfig.brandName} />
+<meta name="robots" content={metadata.noindex ? "noindex,follow" : "index,follow,max-image-preview:large"} />
+<link rel="canonical" href={canonical} />
+<meta property="og:type" content={metadata.type === "ProfilePage" ? "profile" : "website"} />
+<meta property="og:site_name" content={`${portfolioConfig.brandName} · Portfolio profesional`} />
+<meta property="og:locale" content="es_ES" />
+<meta property="og:title" content={metadata.title} />
+<meta property="og:description" content={metadata.description} />
+<meta property="og:url" content={canonical} />
+<meta property="og:image" content={image} />
+<meta property="og:image:alt" content={imageAlt} />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content={metadata.title} />
+<meta name="twitter:description" content={metadata.description} />
+<meta name="twitter:image" content={image} />
+<meta name="twitter:image:alt" content={imageAlt} />
+<script is:inline type="application/ld+json" set:html={serializeStructuredData(buildStructuredData(route, metadata))} />

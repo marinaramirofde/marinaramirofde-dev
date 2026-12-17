@@ -4,7 +4,7 @@ export const portfolioConfig: PortfolioConfig = {
   brandName: "Marina Ramiro Fernández",
   handle: "marinaramirofde_dev",
   role: "Ingeniera Informática · Desarrolladora de Realidad Extendida (XR)",
-  domain: "marinaramirofde.dev",
+  domain: "marinaramirofde.github.io",
   defaultLocale: "es",
   supportedLocales: ["es", "en"],
   intro: {
@@ -25,7 +25,7 @@ export const portfolioConfig: PortfolioConfig = {
     instagram: "https://www.instagram.com/marinaramirofde_dev/",
     youtube: "https://www.youtube.com/@marinaramirofde",
     linkedin: "https://www.linkedin.com/in/marinaramirofde",
-    github: "",
+    github: "https://github.com/marinaramirofde",
     whatsapp: "",
     whatsappCommunity: "",
     email: "marinaramirofde@gmail.com",

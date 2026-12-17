@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f5f8f9"/>
+  <rect x="72" y="82" width="7" height="466" rx="3.5" fill="#285e70"/>
+  <g font-family="Arial,sans-serif" fill="#363e4f">
+    <text x="115" y="143" font-size="25" font-weight="600" fill="#285e70">PORTFOLIO PROFESIONAL</text>
+    <text x="111" y="256" font-size="66" font-weight="700">Marina Ramiro</text>
+    <text x="111" y="333" font-size="66" font-weight="700">Fernández</text>
+    <text x="115" y="414" font-size="31">Ingeniería de software · Realidad extendida (XR)</text>
+    <text x="115" y="464" font-size="31" fill="#285e70">Innovación tecnológica · HealthTech</text>
+    <text x="115" y="538" font-size="24" fill="#63717b">Valencia, España · ARTEMISA · VREHABILITAR</text>
+  </g>
+</svg>

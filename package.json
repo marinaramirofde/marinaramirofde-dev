@@ -5,7 +5,8 @@
     "type":  "module",
     "scripts":  {
                     "dev":  "astro dev",
-                    "build":  "astro check \u0026\u0026 astro build",
+                    "build":  "astro check \u0026\u0026 astro build \u0026\u0026 node scripts/check-seo.mjs",
+                    "check:seo": "node scripts/check-seo.mjs",
                     "preview":  "astro preview",
                     "astro":  "astro"
                 },

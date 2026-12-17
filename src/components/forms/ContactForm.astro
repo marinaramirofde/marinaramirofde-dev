@@ -1,7 +1,8 @@
 ---
 import { portfolioConfig } from "../../config/portfolio.config";
 import { socialItems } from "../../data/social";
-const { t } = Astro.props;
+const { t, headingLevel = "h2" } = Astro.props;
+const Heading = headingLevel as "h1" | "h2";
 const action = portfolioConfig.form.endpoint || "#";
 const basePath = import.meta.env.BASE_URL.endsWith("/") ? import.meta.env.BASE_URL : `${import.meta.env.BASE_URL}/`;
 const privacyHref = `${basePath}privacidad`;
@@ -10,7 +11,7 @@ const privacyHref = `${basePath}privacidad`;
 <section class="section section--dark contact" id="contact" aria-labelledby="contact-title">
   <div class="contact__intro" data-reveal>
     <p class="eyebrow" data-i18n="contact.eyebrow">{t.contact.eyebrow}</p>
-    <h2 id="contact-title" data-i18n="contact.title">{t.contact.title}</h2>
+    <Heading class="contact-heading" id="contact-title" data-i18n="contact.title">{t.contact.title}</Heading>
     <p data-i18n="contact.text">{t.contact.text}</p>
     <div class="contact__socials" aria-label="Social links">
       {socialItems.map((item) => (
@@ -41,3 +42,8 @@ const privacyHref = `${basePath}privacidad`;
     </div>
   </form>
 </section>
+<style>
+  /* Keep the same appearance when the standalone contact page uses an H1. */
+  .contact-heading { font-family: var(--font-heading); font-size: 4.8rem; font-weight: 700; line-height: .95; letter-spacing: 0; max-width: none; }
+  @media (max-width: 560px) { .contact-heading { font-size: clamp(2.35rem, 11vw, 4rem); } }
+</style>

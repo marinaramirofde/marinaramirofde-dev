@@ -3765,7 +3765,7 @@ body {
 .youtube__copy > h2 + p,
 .faq__header > h2 + p,
 .recommendations__header > h2 + p,
-.contact__intro > h2 + p {
+.contact__intro > :is(h1, h2) + p {
   margin-top: clamp(1.35rem, 2.2vw, 2rem);
 }
 
@@ -4248,7 +4248,7 @@ body {
   .youtube__copy > h2 + p,
   .faq__header > h2 + p,
   .recommendations__header > h2 + p,
-  .contact__intro > h2 + p {
+  .contact__intro > :is(h1, h2) + p {
     margin-top: 1.2rem;
   }
 

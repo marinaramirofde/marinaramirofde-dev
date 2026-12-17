@@ -35,7 +35,13 @@ export const es = {
   },
   about: {
     eyebrow: "Sobre mí / Perfil", title: "Sobre mí",
-    text: "Ingeniera informática y desarrolladora XR orientada a crear experiencias inmersivas útiles, claras y técnicamente sólidas para salud, educación, investigación y visualización médica.",
+    text: "Marina Ramiro Fernández, ingeniera informática del software y desarrolladora XR en Valencia, España. Experiencia en investigación aplicada, innovación tecnológica y soluciones HealthTech de visualización médica y rehabilitación.",
+    background: "Graduada en Ingeniería Informática del Software por la Universidad de Sevilla (2018–2024). Experiencia como Ingeniera de Investigación y Desarrolladora XR en FISABIO, en la Unidad Mixta de Investigación en Imagen Biomédica e Inteligencia Artificial (UMIB-IA), durante mayo de 2025 – diciembre de 2026.",
+    expertise: "La experiencia técnica abarca ingeniería de software, realidad extendida (XR), aumentada (AR), virtual (VR) y mixta (MR), imagen biomédica, visualización médica tridimensional y desarrollo tecnológico aplicado a salud.",
+    growth: "Me interesa seguir creciendo en gestión de proyectos, innovación abierta, desarrollo de producto y transferencia tecnológica, y explorar la aplicación de tecnologías emergentes a la transformación digital.",
+    projectsLink: "Conocer los proyectos ARTEMISA y VREHABILITAR",
+    trajectoryLink: "Ver formación y experiencia profesional",
+    growthTitle: "Intereses y desarrollo profesional",
     cta: "Leer más", facts: ["Ingeniería de software", "Realidad extendida", "Visualización médica"]
   },
   experience: {
@@ -46,7 +52,7 @@ export const es = {
     focus: "Tecnología · Innovación · Impacto social",
     location: "Valencia, España",
     educationLabel: "Formación",
-    educationTitle: "Grado en Ingeniería Informática de Software",
+    educationTitle: "Grado en Ingeniería Informática del Software",
     educationInstitution: "Universidad de Sevilla",
     educationYear: "2018-2024",
     educationItems: ["Trabajo Fin de Grado — Matrícula de Honor", "Mención honorífica en los Premios al Mejor TFG 2024"],
